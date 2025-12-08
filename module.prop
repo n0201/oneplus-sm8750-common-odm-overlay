@@ -1,6 +1,7 @@
 id=fix-signal-oplus
 name=Fix signal, FP and Face Unlock for OPlus SM8750
-version=v5
-versionCode=5
+version=v1
+versionCode=1
 description=Fix signal, FP and Face Unlock for OPlus SM8750
-author=厕纸狂魔
+author=厕纸狂魔 and n0201
+updateJson=https://raw.githubusercontent.com/n0201/oneplus-sm8750-common-odm-overlay/main/update.json
